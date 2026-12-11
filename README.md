@@ -294,23 +294,23 @@ The following screenshots were captured during local GlowCare V2 development and
 
 **Homepage — original visual identity preserved**
 
-![GlowCare homepage](docs/screenshots/homepage.jpg)
+![GlowCare homepage](homepage.jpg)
 
 **Personalized recommendations — catalog prices and graceful image fallback**
 
-![Recommendation carousel](docs/screenshots/recommendations.jpg)
+![Recommendation carousel](recommendations.jpg)
 
 **Generated product advice — integrated into the original recommendation cards**
 
-![AI-generated advice](docs/screenshots/product-advice.jpg)
+![AI-generated advice](product-advice.jpg)
 
 | Conversational assistant | Structured product lookup |
 |:---:|:---:|
-| <img src="docs/screenshots/assistant.jpg" alt="GlowCare assistant" width="300"> | <img src="docs/screenshots/product-lookup.jpg" alt="Product lookup" width="300"> |
+| <img src="docs/screenshots/assistant.jpg" alt="GlowCare assistant" width="300"> | <img src="product-lookup.jpg" alt="Product lookup" width="300"> |
 
 | Morning routine excerpt | Evening routine excerpt | Product comparison |
 |:---:|:---:|:---:|
-| <img src="docs/screenshots/routine-morning.jpg" alt="Morning routine" width="240"> | <img src="docs/screenshots/routine-evening.jpg" alt="Evening routine" width="240"> | <img src="docs/screenshots/comparison.jpg" alt="Product comparison" width="240"> |
+| <img src="routine-morning.jpg" alt="Morning routine" width="240"> | <img src="routine-evening.jpg" alt="Evening routine" width="240"> | <img src="comparison.jpg" alt="Product comparison" width="240"> |
 
 These interfaces demonstrate the practical application of the research pipeline: profile-based ranking, structured evidence, conversational context, routine selection and comparison of recorded product attributes. Product prices reflect the catalog snapshot; generated advice requires further semantic and safety evaluation.
 
