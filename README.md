@@ -288,6 +288,32 @@ sequenceDiagram
 
 Sessions reside in memory and reset on restart. This is a local research application, not a production service.
 
+### Application demonstration
+
+The following screenshots were captured during local GlowCare V2 development and testing. They illustrate the actual interface and its integration with the recommendation and conversational engines, rather than simulated mockups. Some captures precede the final price and layout refinements. They demonstrate functionality, not clinical efficacy or independent answer validation.
+
+**Homepage — original visual identity preserved**
+
+![GlowCare homepage](docs/screenshots/homepage.jpg)
+
+**Personalized recommendations — catalog prices and graceful image fallback**
+
+![Recommendation carousel](docs/screenshots/recommendations.jpg)
+
+**Generated product advice — integrated into the original recommendation cards**
+
+![AI-generated advice](docs/screenshots/product-advice.jpg)
+
+| Conversational assistant | Structured product lookup |
+|:---:|:---:|
+| <img src="docs/screenshots/assistant.jpg" alt="GlowCare assistant" width="300"> | <img src="docs/screenshots/product-lookup.jpg" alt="Product lookup" width="300"> |
+
+| Morning routine excerpt | Evening routine excerpt | Product comparison |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/routine-morning.jpg" alt="Morning routine" width="240"> | <img src="docs/screenshots/routine-evening.jpg" alt="Evening routine" width="240"> | <img src="docs/screenshots/comparison.jpg" alt="Product comparison" width="240"> |
+
+These interfaces demonstrate the practical application of the research pipeline: profile-based ranking, structured evidence, conversational context, routine selection and comparison of recorded product attributes. Product prices reflect the catalog snapshot; generated advice requires further semantic and safety evaluation.
+
 ## 6. Stack and repository
 
 Python · Pandas · NumPy · NetworkX · FAISS · BGE-M3 · Qwen 2.5 · Ollama · FastAPI · React · Jupyter · WSL
@@ -333,7 +359,7 @@ Ollama must be running with the configured BGE-M3 model and local `qwen-lite` mo
 - Local inference optimization and improved conversational context handling.
 - Replacement of legacy hardcoded frontend performance metrics with documented research results.
 - Decoupling the runtime from research notebooks, dependency pinning and licensed resource reconstruction.
-- Application screenshots, end-to-end tests and production security controls.
+- Expanded application demonstrations, end-to-end tests and production security controls.
 
 ## Author and responsible use
 
