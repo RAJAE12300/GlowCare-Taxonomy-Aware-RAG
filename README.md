@@ -306,7 +306,7 @@ The following screenshots were captured during local GlowCare V2 development and
 
 | Conversational assistant | Structured product lookup |
 |:---:|:---:|
-| <img src="docs/screenshots/assistant.jpg" alt="GlowCare assistant" width="300"> | <img src="product-lookup.jpg" alt="Product lookup" width="300"> |
+| <img src="assistant.jpg" alt="GlowCare assistant" width="300"> | <img src="product-lookup.jpg" alt="Product lookup" width="300"> |
 
 | Morning routine excerpt | Evening routine excerpt | Product comparison |
 |:---:|:---:|:---:|
