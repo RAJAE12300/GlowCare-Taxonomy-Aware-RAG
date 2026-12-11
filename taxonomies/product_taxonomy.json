@@ -1,0 +1,282 @@
+{
+    "name": "GlowCare Product Taxonomy",
+    "version": "1.0-draft",
+    "semantic_validation": "pending",
+    "roots": [
+        "Skincare products"
+    ],
+    "statistics": {
+        "concepts": 27,
+        "relationships": 26,
+        "maximum_depth": 3
+    },
+    "concepts": [
+        {
+            "id": "Skincare products",
+            "name": "Skincare products",
+            "concept_type": "root"
+        },
+        {
+            "id": "Cleansing and exfoliation",
+            "name": "Cleansing and exfoliation",
+            "concept_type": "category"
+        },
+        {
+            "id": "Cleansing",
+            "name": "Cleansing",
+            "concept_type": "subcategory"
+        },
+        {
+            "id": "Cleanser",
+            "name": "Cleanser",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Body Wash",
+            "name": "Body Wash",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Exfoliation",
+            "name": "Exfoliation",
+            "concept_type": "subcategory"
+        },
+        {
+            "id": "Exfoliator",
+            "name": "Exfoliator",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Peel",
+            "name": "Peel",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Moisturising and conditioning",
+            "name": "Moisturising and conditioning",
+            "concept_type": "category"
+        },
+        {
+            "id": "Moisturising formats",
+            "name": "Moisturising formats",
+            "concept_type": "subcategory"
+        },
+        {
+            "id": "Moisturiser",
+            "name": "Moisturiser",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Balm",
+            "name": "Balm",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Oil",
+            "name": "Oil",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Treatment and supplementary care",
+            "name": "Treatment and supplementary care",
+            "concept_type": "category"
+        },
+        {
+            "id": "Targeted care",
+            "name": "Targeted care",
+            "concept_type": "subcategory"
+        },
+        {
+            "id": "Serum",
+            "name": "Serum",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Eye Care",
+            "name": "Eye Care",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Supplementary care",
+            "name": "Supplementary care",
+            "concept_type": "subcategory"
+        },
+        {
+            "id": "Mask",
+            "name": "Mask",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Toning and refreshing",
+            "name": "Toning and refreshing",
+            "concept_type": "category"
+        },
+        {
+            "id": "Liquid care formats",
+            "name": "Liquid care formats",
+            "concept_type": "subcategory"
+        },
+        {
+            "id": "Mist",
+            "name": "Mist",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Toner",
+            "name": "Toner",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Bath care",
+            "name": "Bath care",
+            "concept_type": "category"
+        },
+        {
+            "id": "Bath additives",
+            "name": "Bath additives",
+            "concept_type": "subcategory"
+        },
+        {
+            "id": "Bath Oil",
+            "name": "Bath Oil",
+            "concept_type": "product_type"
+        },
+        {
+            "id": "Bath Salts",
+            "name": "Bath Salts",
+            "concept_type": "product_type"
+        }
+    ],
+    "relationships": [
+        {
+            "parent": "Skincare products",
+            "child": "Cleansing and exfoliation",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skincare products",
+            "child": "Moisturising and conditioning",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skincare products",
+            "child": "Treatment and supplementary care",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skincare products",
+            "child": "Toning and refreshing",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skincare products",
+            "child": "Bath care",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Cleansing and exfoliation",
+            "child": "Cleansing",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Cleansing and exfoliation",
+            "child": "Exfoliation",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Cleansing",
+            "child": "Cleanser",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Cleansing",
+            "child": "Body Wash",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Exfoliation",
+            "child": "Exfoliator",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Exfoliation",
+            "child": "Peel",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Moisturising and conditioning",
+            "child": "Moisturising formats",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Moisturising formats",
+            "child": "Moisturiser",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Moisturising formats",
+            "child": "Balm",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Moisturising formats",
+            "child": "Oil",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Treatment and supplementary care",
+            "child": "Targeted care",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Treatment and supplementary care",
+            "child": "Supplementary care",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Targeted care",
+            "child": "Serum",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Targeted care",
+            "child": "Eye Care",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Supplementary care",
+            "child": "Mask",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Toning and refreshing",
+            "child": "Liquid care formats",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Liquid care formats",
+            "child": "Mist",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Liquid care formats",
+            "child": "Toner",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Bath care",
+            "child": "Bath additives",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Bath additives",
+            "child": "Bath Oil",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Bath additives",
+            "child": "Bath Salts",
+            "relationship": "broader_narrower"
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+taxonomy,acyclic,connected,single_root,all_concepts_reachable,structurally_valid
+Product taxonomy,True,True,True,True,True
+Functional ingredient taxonomy,True,True,True,True,True
+Skin concern taxonomy,True,True,True,True,True
+Skin type taxonomy,True,True,True,True,True

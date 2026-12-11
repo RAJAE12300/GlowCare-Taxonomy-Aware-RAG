@@ -1,0 +1,11 @@
+validation_test,passed
+All product records preserved,True
+Unique product identifiers,True
+Unique ingredient identifiers,True
+All products classified,True
+All suitability labels mapped,True
+Valid product-ingredient product IDs,True
+Valid product-ingredient ingredient IDs,True
+Valid ingredient-function ingredient IDs,True
+Valid cosmetic function concepts,True
+Valid product-concern associations,True

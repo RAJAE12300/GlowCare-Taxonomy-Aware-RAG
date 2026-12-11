@@ -1,0 +1,52 @@
+{
+  "protocol_version": "1.0",
+  "split": "development",
+  "evaluation_method": "Model-assisted semantic annotation with human verification",
+  "expected_answers": 90,
+  "reference_basis": "GlowCare benchmark v1.1 and supplied reference documents",
+  "review_design": "Partially blinded randomized answer review",
+  "correctness_scale": [
+    0,
+    1,
+    2
+  ],
+  "completeness_scale": [
+    0,
+    1,
+    2
+  ],
+  "grounding_scale": [
+    0,
+    1,
+    2
+  ],
+  "abstention_scale": [
+    0,
+    1
+  ],
+  "hierarchical_accuracy_scale": [
+    0,
+    1,
+    2
+  ],
+  "citation_grounding_scale": [
+    0,
+    1,
+    2
+  ],
+  "non_applicable_metrics": null,
+  "set_evaluation": {
+    "canonical_labels": true,
+    "semantic_equivalents_allowed": true,
+    "negated_facts_excluded": true,
+    "duplicates_counted_once": true,
+    "unsupported_extra_facts_penalized": true
+  },
+  "limitations": [
+    "System identity may be inferred from answer format.",
+    "Model-assisted annotations require human verification.",
+    "Benchmark references originate from the GlowCare dataset.",
+    "Independent benchmark semantic validation is pending.",
+    "Label mention coverage is not semantic recall."
+  ]
+}

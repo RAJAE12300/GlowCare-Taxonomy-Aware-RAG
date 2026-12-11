@@ -1,0 +1,17 @@
+{
+  "development_questions": 30,
+  "systems": [
+    "llm_only",
+    "standard_rag",
+    "taxonomy_aware_rag"
+  ],
+  "generated_answers": 90,
+  "generation_completed": true,
+  "invalid_checkpoints": 0,
+  "truncated_answers": 0,
+  "automatic_citation_evaluation_completed": true,
+  "automatic_label_evaluation_completed": true,
+  "semantic_review_prepared": true,
+  "semantic_review_completed": false,
+  "held_out_evaluation_started": false
+}

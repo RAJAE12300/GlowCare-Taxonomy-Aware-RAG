@@ -1,0 +1,5 @@
+taxonomy,concepts,relationships,maximum_depth,acyclic,connected
+Product taxonomy,27,26,3,True,True
+Functional ingredient taxonomy,94,93,3,True,True
+Skin concern taxonomy,13,12,2,True,True
+Skin type taxonomy,5,4,1,True,True

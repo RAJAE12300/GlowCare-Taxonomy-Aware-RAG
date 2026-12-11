@@ -1,0 +1,148 @@
+{
+    "name": "GlowCare Skin Concern Taxonomy",
+    "version": "1.0-draft",
+    "semantic_validation": "pending",
+    "roots": [
+        "Skin concerns"
+    ],
+    "statistics": {
+        "concepts": 13,
+        "relationships": 12,
+        "maximum_depth": 2
+    },
+    "concepts": [
+        {
+            "id": "Skin concerns",
+            "name": "Skin concerns",
+            "concept_type": "root"
+        },
+        {
+            "id": "Hydration-related concerns",
+            "name": "Hydration-related concerns",
+            "concept_type": "category"
+        },
+        {
+            "id": "Dryness",
+            "name": "Dryness",
+            "concept_type": "concern",
+            "original_label": "dryness"
+        },
+        {
+            "id": "Blemish-related concerns",
+            "name": "Blemish-related concerns",
+            "concept_type": "category"
+        },
+        {
+            "id": "Acne",
+            "name": "Acne",
+            "concept_type": "concern",
+            "original_label": "acne"
+        },
+        {
+            "id": "Skin texture concerns",
+            "name": "Skin texture concerns",
+            "concept_type": "category"
+        },
+        {
+            "id": "Pores",
+            "name": "Pores",
+            "concept_type": "concern",
+            "original_label": "pores"
+        },
+        {
+            "id": "Pigmentation concerns",
+            "name": "Pigmentation concerns",
+            "concept_type": "category"
+        },
+        {
+            "id": "Dark spots",
+            "name": "Dark spots",
+            "concept_type": "concern",
+            "original_label": "taches"
+        },
+        {
+            "id": "Redness-related concerns",
+            "name": "Redness-related concerns",
+            "concept_type": "category"
+        },
+        {
+            "id": "Redness",
+            "name": "Redness",
+            "concept_type": "concern",
+            "original_label": "rougeurs"
+        },
+        {
+            "id": "Age-related skin concerns",
+            "name": "Age-related skin concerns",
+            "concept_type": "category"
+        },
+        {
+            "id": "Wrinkles",
+            "name": "Wrinkles",
+            "concept_type": "concern",
+            "original_label": "rides"
+        }
+    ],
+    "relationships": [
+        {
+            "parent": "Skin concerns",
+            "child": "Hydration-related concerns",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin concerns",
+            "child": "Blemish-related concerns",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin concerns",
+            "child": "Skin texture concerns",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin concerns",
+            "child": "Pigmentation concerns",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin concerns",
+            "child": "Redness-related concerns",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin concerns",
+            "child": "Age-related skin concerns",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Hydration-related concerns",
+            "child": "Dryness",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Blemish-related concerns",
+            "child": "Acne",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin texture concerns",
+            "child": "Pores",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Pigmentation concerns",
+            "child": "Dark spots",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Redness-related concerns",
+            "child": "Redness",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Age-related skin concerns",
+            "child": "Wrinkles",
+            "relationship": "broader_narrower"
+        }
+    ]
+}

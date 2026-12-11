@@ -1,0 +1,10 @@
+metric,coverage_percentage
+Product taxonomy coverage,100.0
+Skin suitability coverage,100.0
+Concern label coverage,100.0
+Product-level concern coverage,77.5
+Reference function coverage,100.0
+Ingredient identity matching coverage,75.18
+Ingredient functional coverage,74.64
+Weighted ingredient matching coverage,84.37
+Weighted functional coverage,84.04

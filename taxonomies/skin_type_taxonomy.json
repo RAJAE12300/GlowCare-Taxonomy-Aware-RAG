@@ -1,0 +1,62 @@
+{
+    "name": "GlowCare Skin Type Taxonomy",
+    "version": "1.0-draft",
+    "semantic_validation": "pending",
+    "roots": [
+        "Skin types"
+    ],
+    "statistics": {
+        "concepts": 5,
+        "relationships": 4,
+        "maximum_depth": 1
+    },
+    "concepts": [
+        {
+            "id": "Skin types",
+            "name": "Skin types",
+            "concept_type": "root"
+        },
+        {
+            "id": "Dry skin",
+            "name": "Dry skin",
+            "concept_type": "skin_type"
+        },
+        {
+            "id": "Oily skin",
+            "name": "Oily skin",
+            "concept_type": "skin_type"
+        },
+        {
+            "id": "Combination skin",
+            "name": "Combination skin",
+            "concept_type": "skin_type"
+        },
+        {
+            "id": "Normal skin",
+            "name": "Normal skin",
+            "concept_type": "skin_type"
+        }
+    ],
+    "relationships": [
+        {
+            "parent": "Skin types",
+            "child": "Dry skin",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin types",
+            "child": "Oily skin",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin types",
+            "child": "Combination skin",
+            "relationship": "broader_narrower"
+        },
+        {
+            "parent": "Skin types",
+            "child": "Normal skin",
+            "relationship": "broader_narrower"
+        }
+    ]
+}

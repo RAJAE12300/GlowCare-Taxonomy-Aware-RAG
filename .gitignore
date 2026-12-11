@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# React
+node_modules/
+build/
+dist/
+
+# Models and large binary artifacts
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Generated vector indexes
+*.faiss
+*.npy
+*.npz
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Archives
+*.zip
+*.tar.gz
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*Zone.Identifier
+
+# IDE
+.vscode/
+.idea/
+# Research resources pending redistribution review
+/data/
+/indexes/
+/evaluation/
+/recommendation/
+/results/
+
+# Credentials
+*.pem
+*.key
+/research/taxonomy/matching_comparison.csv

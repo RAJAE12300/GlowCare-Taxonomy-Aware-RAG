@@ -1,0 +1,1137 @@
+{
+    "name": "GlowCare Functional Ingredient Taxonomy",
+    "version": "1.0-draft",
+    "semantic_validation": "pending",
+    "roots": [
+        "COSMETIC FUNCTIONS"
+    ],
+    "statistics": {
+        "concepts": 94,
+        "relationships": 93,
+        "maximum_depth": 3
+    },
+    "concepts": [
+        {
+            "id": "COSMETIC FUNCTIONS",
+            "name": "COSMETIC FUNCTIONS",
+            "concept_type": "root"
+        },
+        {
+            "id": "ABRASIVE",
+            "name": "ABRASIVE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ABSORBENT",
+            "name": "ABSORBENT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ADHESIVE",
+            "name": "ADHESIVE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTI-SEBORRHEIC",
+            "name": "ANTI-SEBORRHEIC",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTI-SEBUM",
+            "name": "ANTI-SEBUM",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTICAKING",
+            "name": "ANTICAKING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTICORROSIVE",
+            "name": "ANTICORROSIVE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTIFOAMING",
+            "name": "ANTIFOAMING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTIMICROBIAL",
+            "name": "ANTIMICROBIAL",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTIOXIDANT",
+            "name": "ANTIOXIDANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTIPERSPIRANT",
+            "name": "ANTIPERSPIRANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTIPLAQUE",
+            "name": "ANTIPLAQUE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ANTISTATIC",
+            "name": "ANTISTATIC",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ASTRINGENT",
+            "name": "ASTRINGENT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "BINDING",
+            "name": "BINDING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "BLEACHING",
+            "name": "BLEACHING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "BUFFERING",
+            "name": "BUFFERING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "BULKING",
+            "name": "BULKING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "CHELATING",
+            "name": "CHELATING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "CLEANSING",
+            "name": "CLEANSING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "COLORANT",
+            "name": "COLORANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "DENATURANT",
+            "name": "DENATURANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "DEODORANT",
+            "name": "DEODORANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "DEPILATORY",
+            "name": "DEPILATORY",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "DETANGLING",
+            "name": "DETANGLING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "DISPERSING NON-SURFACTANT",
+            "name": "DISPERSING NON-SURFACTANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "EMULSION STABILISING",
+            "name": "EMULSION STABILISING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "EPILATING",
+            "name": "EPILATING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "EXFOLIATING",
+            "name": "EXFOLIATING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "EYELASH CONDITIONING",
+            "name": "EYELASH CONDITIONING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "FILM FORMING",
+            "name": "FILM FORMING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "FLAVOURING",
+            "name": "FLAVOURING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "FOAMING",
+            "name": "FOAMING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "FRAGRANCE",
+            "name": "FRAGRANCE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "GEL FORMING",
+            "name": "GEL FORMING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "HAIR CONDITIONING",
+            "name": "HAIR CONDITIONING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "HAIR DYEING",
+            "name": "HAIR DYEING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "HAIR FIXING",
+            "name": "HAIR FIXING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "HAIR WAVING OR STRAIGHTENING",
+            "name": "HAIR WAVING OR STRAIGHTENING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "HUMECTANT",
+            "name": "HUMECTANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "KERATOLYTIC",
+            "name": "KERATOLYTIC",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "LIGHT STABILIZER",
+            "name": "LIGHT STABILIZER",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "LYTIC",
+            "name": "LYTIC",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "MOISTURISING",
+            "name": "MOISTURISING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "NAIL CONDITIONING",
+            "name": "NAIL CONDITIONING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "NAIL SCULPTING",
+            "name": "NAIL SCULPTING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "OPACIFYING",
+            "name": "OPACIFYING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "ORAL CARE",
+            "name": "ORAL CARE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "OXIDISING",
+            "name": "OXIDISING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "PEARLESCENT",
+            "name": "PEARLESCENT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "PERFUMING",
+            "name": "PERFUMING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "PH ADJUSTERS",
+            "name": "PH ADJUSTERS",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "PLASTICISER",
+            "name": "PLASTICISER",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "PRESERVATIVE",
+            "name": "PRESERVATIVE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "PROPELLANT",
+            "name": "PROPELLANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "REDUCING",
+            "name": "REDUCING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "REFATTING",
+            "name": "REFATTING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "REFRESHING",
+            "name": "REFRESHING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SKIN CONDITIONING",
+            "name": "SKIN CONDITIONING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SKIN CONDITIONING - EMOLLIENT",
+            "name": "SKIN CONDITIONING - EMOLLIENT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SKIN CONDITIONING - HUMECTANT",
+            "name": "SKIN CONDITIONING - HUMECTANT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SKIN CONDITIONING - MISCELLANEOUS",
+            "name": "SKIN CONDITIONING - MISCELLANEOUS",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SKIN CONDITIONING - OCCLUSIVE",
+            "name": "SKIN CONDITIONING - OCCLUSIVE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SKIN PROTECTING",
+            "name": "SKIN PROTECTING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SLIP MODIFIER",
+            "name": "SLIP MODIFIER",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SMOOTHING",
+            "name": "SMOOTHING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SOLVENT",
+            "name": "SOLVENT",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SOOTHING",
+            "name": "SOOTHING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SURFACE MODIFIER",
+            "name": "SURFACE MODIFIER",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SURFACTANT - CLEANSING",
+            "name": "SURFACTANT - CLEANSING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SURFACTANT - DISPERSING",
+            "name": "SURFACTANT - DISPERSING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SURFACTANT - EMULSIFYING",
+            "name": "SURFACTANT - EMULSIFYING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SURFACTANT - FOAM BOOSTING",
+            "name": "SURFACTANT - FOAM BOOSTING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SURFACTANT - HYDROTROPE",
+            "name": "SURFACTANT - HYDROTROPE",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SURFACTANT - SOLUBILIZING",
+            "name": "SURFACTANT - SOLUBILIZING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "TANNING",
+            "name": "TANNING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "TONIC",
+            "name": "TONIC",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "UV ABSORBER",
+            "name": "UV ABSORBER",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "UV FILTER",
+            "name": "UV FILTER",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "VISCOSITY CONTROLLING",
+            "name": "VISCOSITY CONTROLLING",
+            "concept_type": "reference_function",
+            "source": "CosIng historical CSV"
+        },
+        {
+            "id": "SKIN CARE FUNCTIONS",
+            "name": "SKIN CARE FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "CLEANSING AND EXFOLIATION FUNCTIONS",
+            "name": "CLEANSING AND EXFOLIATION FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "SURFACE ACTIVITY FUNCTIONS",
+            "name": "SURFACE ACTIVITY FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "SURFACTANT",
+            "name": "SURFACTANT",
+            "concept_type": "constructed_parent"
+        },
+        {
+            "id": "FORMULATION STABILITY FUNCTIONS",
+            "name": "FORMULATION STABILITY FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "FORMULATION TEXTURE FUNCTIONS",
+            "name": "FORMULATION TEXTURE FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "SENSORY AND APPEARANCE FUNCTIONS",
+            "name": "SENSORY AND APPEARANCE FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "UV RELATED FUNCTIONS",
+            "name": "UV RELATED FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "FORMULATION CARRIER FUNCTIONS",
+            "name": "FORMULATION CARRIER FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "HAIR AND EYELASH FUNCTIONS",
+            "name": "HAIR AND EYELASH FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "NAIL CARE FUNCTIONS",
+            "name": "NAIL CARE FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "ORAL CARE FUNCTIONS",
+            "name": "ORAL CARE FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        },
+        {
+            "id": "OTHER SPECIALIZED FUNCTIONS",
+            "name": "OTHER SPECIALIZED FUNCTIONS",
+            "concept_type": "constructed_group",
+            "source": "GlowCare semantic refinement"
+        }
+    ],
+    "relationships": [
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "SKIN CARE FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "CLEANSING AND EXFOLIATION FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "SURFACE ACTIVITY FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "FORMULATION STABILITY FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "FORMULATION TEXTURE FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "SENSORY AND APPEARANCE FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "UV RELATED FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "FORMULATION CARRIER FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "HAIR AND EYELASH FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "NAIL CARE FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "ORAL CARE FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "COSMETIC FUNCTIONS",
+            "child": "OTHER SPECIALIZED FUNCTIONS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CONDITIONING",
+            "child": "SKIN CONDITIONING - EMOLLIENT",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SKIN CONDITIONING",
+            "child": "SKIN CONDITIONING - HUMECTANT",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SKIN CONDITIONING",
+            "child": "SKIN CONDITIONING - MISCELLANEOUS",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SKIN CONDITIONING",
+            "child": "SKIN CONDITIONING - OCCLUSIVE",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "SKIN CONDITIONING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "SKIN PROTECTING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "HUMECTANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "MOISTURISING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "SOOTHING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "SMOOTHING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "REFATTING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "REFRESHING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "TONIC",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "ASTRINGENT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "ANTI-SEBUM",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SKIN CARE FUNCTIONS",
+            "child": "ANTI-SEBORRHEIC",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "CLEANSING AND EXFOLIATION FUNCTIONS",
+            "child": "CLEANSING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "CLEANSING AND EXFOLIATION FUNCTIONS",
+            "child": "EXFOLIATING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "CLEANSING AND EXFOLIATION FUNCTIONS",
+            "child": "ABRASIVE",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "CLEANSING AND EXFOLIATION FUNCTIONS",
+            "child": "KERATOLYTIC",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SURFACE ACTIVITY FUNCTIONS",
+            "child": "SURFACTANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SURFACE ACTIVITY FUNCTIONS",
+            "child": "FOAMING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SURFACE ACTIVITY FUNCTIONS",
+            "child": "DISPERSING NON-SURFACTANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SURFACE ACTIVITY FUNCTIONS",
+            "child": "SURFACE MODIFIER",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SURFACE ACTIVITY FUNCTIONS",
+            "child": "ANTIFOAMING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SURFACTANT",
+            "child": "SURFACTANT - CLEANSING",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SURFACTANT",
+            "child": "SURFACTANT - DISPERSING",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SURFACTANT",
+            "child": "SURFACTANT - EMULSIFYING",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SURFACTANT",
+            "child": "SURFACTANT - FOAM BOOSTING",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SURFACTANT",
+            "child": "SURFACTANT - HYDROTROPE",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "SURFACTANT",
+            "child": "SURFACTANT - SOLUBILIZING",
+            "relationship": "broader_narrower",
+            "construction_method": "reference_label_parsing"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "PRESERVATIVE",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "ANTIOXIDANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "CHELATING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "BUFFERING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "PH ADJUSTERS",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "EMULSION STABILISING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "LIGHT STABILIZER",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "ANTICORROSIVE",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION STABILITY FUNCTIONS",
+            "child": "ANTIMICROBIAL",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "VISCOSITY CONTROLLING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "GEL FORMING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "FILM FORMING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "BINDING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "BULKING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "PLASTICISER",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "SLIP MODIFIER",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "ANTICAKING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "ABSORBENT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION TEXTURE FUNCTIONS",
+            "child": "ADHESIVE",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SENSORY AND APPEARANCE FUNCTIONS",
+            "child": "FRAGRANCE",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SENSORY AND APPEARANCE FUNCTIONS",
+            "child": "PERFUMING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SENSORY AND APPEARANCE FUNCTIONS",
+            "child": "FLAVOURING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SENSORY AND APPEARANCE FUNCTIONS",
+            "child": "COLORANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SENSORY AND APPEARANCE FUNCTIONS",
+            "child": "OPACIFYING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "SENSORY AND APPEARANCE FUNCTIONS",
+            "child": "PEARLESCENT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "UV RELATED FUNCTIONS",
+            "child": "UV ABSORBER",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "UV RELATED FUNCTIONS",
+            "child": "UV FILTER",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION CARRIER FUNCTIONS",
+            "child": "SOLVENT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION CARRIER FUNCTIONS",
+            "child": "PROPELLANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "FORMULATION CARRIER FUNCTIONS",
+            "child": "DENATURANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "HAIR AND EYELASH FUNCTIONS",
+            "child": "HAIR CONDITIONING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "HAIR AND EYELASH FUNCTIONS",
+            "child": "HAIR DYEING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "HAIR AND EYELASH FUNCTIONS",
+            "child": "HAIR FIXING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "HAIR AND EYELASH FUNCTIONS",
+            "child": "HAIR WAVING OR STRAIGHTENING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "HAIR AND EYELASH FUNCTIONS",
+            "child": "DETANGLING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "HAIR AND EYELASH FUNCTIONS",
+            "child": "ANTISTATIC",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "HAIR AND EYELASH FUNCTIONS",
+            "child": "EYELASH CONDITIONING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "NAIL CARE FUNCTIONS",
+            "child": "NAIL CONDITIONING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "NAIL CARE FUNCTIONS",
+            "child": "NAIL SCULPTING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "ORAL CARE FUNCTIONS",
+            "child": "ORAL CARE",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "ORAL CARE FUNCTIONS",
+            "child": "ANTIPLAQUE",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "ANTIPERSPIRANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "DEODORANT",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "DEPILATORY",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "EPILATING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "BLEACHING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "TANNING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "OXIDISING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "REDUCING",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        },
+        {
+            "parent": "OTHER SPECIALIZED FUNCTIONS",
+            "child": "LYTIC",
+            "relationship": "broader_narrower",
+            "construction_method": "manual_grouping"
+        }
+    ]
+}

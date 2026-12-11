@@ -1,0 +1,3 @@
+method,number_of_groups,silhouette_score
+Automatic clustering,6,0.19069826467190568
+Hybrid taxonomy,5,0.09301990433981021

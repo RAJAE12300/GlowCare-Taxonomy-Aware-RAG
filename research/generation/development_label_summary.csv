@@ -1,0 +1,4 @@
+system,evaluated_answers,mean_label_coverage,median_label_coverage,complete_label_mentions,total_expected_labels,total_matched_labels,micro_label_coverage
+llm_only,22,0.15833333333333333,0.0,0.045454545454545456,94,8,0.0851063829787234
+standard_rag,22,0.8011363636363636,1.0,0.7727272727272727,94,76,0.8085106382978723
+taxonomy_aware_rag,22,0.9857954545454546,1.0,0.9090909090909091,94,91,0.9680851063829787

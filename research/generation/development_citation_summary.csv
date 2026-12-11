@@ -1,0 +1,3 @@
+system,evaluated_answers,answers_with_valid_citation,citation_compliance,mean_citation_id_precision,answers_with_all_valid_citations,total_cited_ids,total_valid_ids,unknown_ids,out_of_context_ids,micro_citation_id_precision
+standard_rag,30,29,0.9666666666666667,1.0,0.9666666666666667,38,38,0,0,1.0
+taxonomy_aware_rag,30,30,1.0,1.0,1.0,104,104,0,0,1.0
